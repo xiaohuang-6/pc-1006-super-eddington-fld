@@ -1,0 +1,49 @@
+{
+  "problem_id": "PC-1006",
+  "title": "Mass retention and radiative efficiency in super-Eddington black-hole accretion",
+  "shard_count": 16,
+  "shard_files": [
+    "results_0.json.gz",
+    "results_1.json.gz",
+    "results_10.json.gz",
+    "results_11.json.gz",
+    "results_12.json.gz",
+    "results_13.json.gz",
+    "results_14.json.gz",
+    "results_15.json.gz",
+    "results_2.json.gz",
+    "results_3.json.gz",
+    "results_4.json.gz",
+    "results_5.json.gz",
+    "results_6.json.gz",
+    "results_7.json.gz",
+    "results_8.json.gz",
+    "results_9.json.gz"
+  ],
+  "headline": "1,536-run 2D axisymmetric FLD super-Eddington disk sweep (`256\u00d796`, `1536/1536` converged): `f_ret in [0.5885, 0.9749]`, `eta_rad in [0.1063, 2.5779]`",
+  "metrics": {
+    "n_baseline": 1536,
+    "converged": 1536,
+    "f_ret_range": [
+      0.5884853198,
+      0.9749294001
+    ],
+    "eta_rad_range": [
+      0.1063398347,
+      2.577861901
+    ]
+  },
+  "checks": [
+    {
+      "fn": "ALL",
+      "kind": "agg_baseline_conv",
+      "val": 1536
+    },
+    {
+      "fn": "ALL",
+      "kind": "agg_baseline_min",
+      "key": "f_ret",
+      "val": 0.5884853198
+    }
+  ]
+}
